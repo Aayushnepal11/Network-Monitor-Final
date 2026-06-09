@@ -1,0 +1,132 @@
+.ant-menu-overflow{
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn-home{
+    display: flex;
+    width: 200px;
+    line-height: 30px;
+    padding: 25px 0;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background: #be1717;
+    color: #fff;
+    outline: none;
+    border: none;
+}
+
+.btn-home:hover{
+    background: red;
+    color: #fff !important;
+    transition: 0.5s ease;
+}
+
+.form-container{
+    transform: translate(-50%, 50%);
+    width: 50%;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+}
+
+
+.ant-input{
+    line-height: 40px;
+}
+
+.flex-card{
+    position: relative;
+    top: 20px;
+    margin: 10px;
+}
+
+.card-btn{
+    margin-top: 7px;
+}
+
+.card-btn:hover{
+    color: #fff !important;
+    background: rgb(168, 25, 25);
+}
+
+.scanner-form{
+    margin: 20px;
+}
+
+.descriptive{
+    font-family: monospace;
+    letter-spacing: 3px;
+    margin: 30px 0;
+    font-weight: lighter;
+}
+
+.banner{
+    background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+    width: 50%;
+    height: 85vh;
+    background-size: cover;
+}
+
+.url-form{
+    flex: 1;
+    margin-left: 20px;
+}
+
+.btn-url{
+    display: flex;
+    justify-content: center;
+}
+
+.information-content{
+    position: relative;
+    top: 10%;
+}
+
+.information-content h1{
+    text-shadow: 5px 2px #b4b4b4;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    text-align: center;
+}
+.information-content h2{
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.information-content p{
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.title-modal{
+    text-align: center;
+    margin: 0;
+    font-weight: 600;
+    font-size: 18px;
+    background: #000;
+    color: #fff;
+}
+
+pre{
+    text-align: center;
+    background: #000;
+    color: #fff;
+}
+
+pre ul {
+    background: black;
+    color: #fff;
+    text-decoration: none;
+}
+
+.title-main{
+    text-align: center;
+    background: #000;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
